@@ -1,20 +1,26 @@
-# Grade-o-matic
+# Grade-o-Matic
 
-Python simple arithmetic auto grader.
+Auto grader written in Python. Grade-o-Matic takes in images of completed math work and outputs the the score - making this grade-o-matic!
 
-## Description
+## Running Locally
 
-Implementing computer vision to read an image of a paper with simple arithmetic operations and giving it a grade based on pre-set answers.
+### Prerequisites
 
-## Dependencies
+Ensure that you have [python](https://python.org) and [uv](https://docs.astral.sh/uv/) installed.
 
-* Latest [Python](https://python.org) Version 
-* [EasyOCR](https://github.com/JaidedAI/EasyOCR)
-* PIL
+### Install
 
-## Authors
-Nihal Mohapatro\
-Quentin Bordelon
+1. Clone the repo
+```sh
+git clone https://github.com/blaze34536/grade-o-matic.git GOM && cd GOM
+```
 
-## License
-This project is licensed under the MIT License - see LICENSE.md for more details
+2. Install the dependencies
+```sh
+uv sync
+```
+
+3. Run it
+```sh
+uv run gom
+```

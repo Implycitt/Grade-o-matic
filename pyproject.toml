@@ -1,0 +1,22 @@
+[project]
+name = "grade-o-matic"
+version = "0.1.0"
+description = "Grading your student's homework has never been easier!"
+readme = "README.md"
+authors = [
+    { name = "Implycitt", email = "qgbordelon@gmail.com" },
+    { name = "Blaze34536", email = "nihal.mohapatro@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "latex2sympy2>=2.0.0",
+    "pix2text>=1.1.7",
+    "rapidocr==3.9.2",
+]
+
+[project.scripts]
+gom = "grade_o_matic:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
