@@ -11,6 +11,7 @@ requires-python = ">=3.12"
 dependencies = [
     "latex2sympy2>=2.0.0",
     "pix2text>=1.1.7",
+    "pytest>=9.2.0",
     "rapidocr==3.9.2",
 ]
 
