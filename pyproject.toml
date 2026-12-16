@@ -10,13 +10,30 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "latex2sympy2>=2.0.0",
-    "pix2text>=1.1.7",
-    "pytest>=9.2.0",
-    "rapidocr==3.9.2",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "transformers[torch]>=5.27.1",
 ]
 
 [project.scripts]
 gom = "grade_o_matic:main"
+format = "grade_o_matic.dev:fmt"
+lint = "grade_o_matic.dev:lint"
+fix = "grade_o_matic.dev:fix"
+check = "grade_o_matic.dev:check"
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu" },
+]
+torchvision = [
+    { index = "pytorch-cpu" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
@@ -24,5 +41,6 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "pytest>=9.2.0",
     "ruff>=0.17.7",
 ]
